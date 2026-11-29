@@ -75,7 +75,8 @@ cv:
           - Yun-Bo Zhao
         publisher: IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) 2026
         date: 2026
-        summary: Accepted paper on legible shared autonomy, enabling robot assistive motion to communicate inferred user goals and confidence through motion.
+        url: https://ieeexplore.ieee.org/document/11776288/
+        summary: Conference paper on legible shared autonomy, enabling robot assistive motion to communicate inferred user goals and confidence through motion.
       - title: "LSTM-MPC: Physically Feasible and Interpretable Trajectory Prediction"
         authors:
           - Jinwei Liu
@@ -95,4 +96,5 @@ cv:
           - Yu Kang
         publisher: IFAC World Congress 2026
         date: 2026
+        url: https://skoge.folk.ntnu.no/prost/proceedings/ifac2026_IFACWC26_preprints/files/1473.pdf
         summary: Accepted paper on human-AI shared control through distributed motor knowledge neuron assemblies.
