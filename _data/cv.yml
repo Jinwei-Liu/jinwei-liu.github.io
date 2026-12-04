@@ -100,4 +100,24 @@ cv:
         summary: Accepted paper on human-AI shared control through distributed motor knowledge neuron assemblies.
 
     Technical Reports:
-      - bullet: "[ARISE: Understanding Failure Modes and Improving the Performance of RLT in Practice](https://arxiv.org/pdf/2612.05720)"
+      - bullet: "December 3, 2026. [ARISE: Understanding Failure Modes and Improving the Performance of RLT in Practice](https://arxiv.org/pdf/2612.05720). Authors: Junyu Lu, Jinwei Liu, Shichao Weng, Yuhua Zhou, Cheng Qian, Haojie Luo, Wantong Zhang, Zhiqiang Wang, Zixuan Feng, Rongfeng Wang, Chuan Xiao, Shuyuan Zheng, Jinwei Du, Tiancheng Feng, and Guanwu Li."
+        title: "ARISE: Understanding Failure Modes and Improving the Performance of RLT in Practice"
+        authors:
+          - Junyu Lu
+          - Jinwei Liu
+          - Shichao Weng
+          - Yuhua Zhou
+          - Cheng Qian
+          - Haojie Luo
+          - Wantong Zhang
+          - Zhiqiang Wang
+          - Zixuan Feng
+          - Rongfeng Wang
+          - Chuan Xiao
+          - Shuyuan Zheng
+          - Jinwei Du
+          - Tiancheng Feng
+          - Guanwu Li
+        publisher: "Technical report, arXiv:2612.05720, December 3, 2026"
+        date: "2026-12-03"
+        url: https://arxiv.org/pdf/2612.05720

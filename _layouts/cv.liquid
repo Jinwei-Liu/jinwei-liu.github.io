@@ -166,6 +166,9 @@ layout: default
               {% elsif section_title == 'Publications' %}
                 {% assign entries = section_entries %}
                 {% include cv/publications.liquid %}
+              {% elsif section_title == 'Technical Reports' %}
+                {% assign entries = section_entries %}
+                {% include cv/publications.liquid %}
               {% elsif section_title == 'Skills' %}
                 {% assign entries = section_entries %}
                 {% include cv/skills.liquid %}
