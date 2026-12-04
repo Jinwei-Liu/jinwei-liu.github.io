@@ -100,7 +100,7 @@ cv:
         summary: Accepted paper on human-AI shared control through distributed motor knowledge neuron assemblies.
 
     Technical Reports:
-      - bullet: "December 3, 2026. [ARISE: Understanding Failure Modes and Improving the Performance of RLT in Practice](https://arxiv.org/pdf/2612.05720). Authors: Junyu Lu∗, Jinwei Liu∗, Shichao Weng∗, Yuhua Zhou, Cheng Qian, Haojie Luo, Wantong Zhang, Zhiqiang Wang, Zixuan Feng, Rongfeng Wang, Chuan Xiao, Shuyuan Zheng, Jinwei Du, Tiancheng Feng, and Guanwu Li. ∗ Equal contribution (co-first authors)."
+      - bullet: "December 3, 2026. [ARISE: Understanding Failure Modes and Improving the Performance of RLT in Practice](https://arxiv.org/pdf/2612.05720). Authors: Junyu Lu∗, Jinwei Liu∗, Shichao Weng∗, Yuhua Zhou, Cheng Qian, Haojie Luo, Wantong Zhang, Zhiqiang Wang, Zixuan Feng, Rongfeng Wang, Chuan Xiao, Shuyuan Zheng, Jinwei Du, Tiancheng Feng, and Guanwu Li. ∗ Equal contribution."
         title: "ARISE: Understanding Failure Modes and Improving the Performance of RLT in Practice"
         authors:
           - Junyu Lu∗
@@ -121,4 +121,4 @@ cv:
         publisher: "Technical report, arXiv:2612.05720"
         date: "2026-12-03"
         url: https://arxiv.org/pdf/2612.05720
-        summary: ∗ Equal contribution (co-first authors). Technical report on diagnosing failure modes in reinforcement learning token training and improving pretrained vision-language-action models through anchored residual learning.
+        summary: ∗ Equal contribution. Technical report on diagnosing failure modes in reinforcement learning token training and improving pretrained vision-language-action models through anchored residual learning.
