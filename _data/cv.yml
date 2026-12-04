@@ -118,6 +118,7 @@ cv:
           - Jinwei Du
           - Tiancheng Feng
           - Guanwu Li
-        publisher: "Technical report, arXiv:2612.05720, December 3, 2026"
+        publisher: "Technical report, arXiv:2612.05720"
         date: "2026-12-03"
         url: https://arxiv.org/pdf/2612.05720
+        summary: Published December 3, 2026.
