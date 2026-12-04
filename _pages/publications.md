@@ -15,6 +15,14 @@ nav_order: 3
 
 <div class="publications">
 
-{% bibliography %}
+{% bibliography --file papers %}
+
+</div>
+
+## Technical Reports
+
+<div class="publications">
+
+{% bibliography --file technical_reports %}
 
 </div>

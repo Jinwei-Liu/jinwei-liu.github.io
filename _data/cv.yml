@@ -121,4 +121,4 @@ cv:
         publisher: "Technical report, arXiv:2612.05720"
         date: "2026-12-03"
         url: https://arxiv.org/pdf/2612.05720
-        summary: Published December 3, 2026. Technical report on diagnosing failure modes in reinforcement learning token training and improving pretrained vision-language-action models through anchored residual learning.
+        summary: Technical report on diagnosing failure modes in reinforcement learning token training and improving pretrained vision-language-action models through anchored residual learning.
