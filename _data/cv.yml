@@ -24,8 +24,6 @@ cv:
         start_date: 2026-06
         end_date: 2026-08
         location: Shanghai, China
-        highlights:
-          - "Co-authored technical report: [ARISE: Understanding Failure Modes and Improving the Performance of RLT in Practice](https://arxiv.org/pdf/2612.05720)"
 
     Education:
       - institution: University of Science and Technology of China
@@ -100,3 +98,6 @@ cv:
         date: 2026
         url: https://skoge.folk.ntnu.no/prost/proceedings/ifac2026_IFACWC26_preprints/files/1473.pdf
         summary: Accepted paper on human-AI shared control through distributed motor knowledge neuron assemblies.
+
+    Technical Reports:
+      - bullet: "[ARISE: Understanding Failure Modes and Improving the Performance of RLT in Practice](https://arxiv.org/pdf/2612.05720)"
