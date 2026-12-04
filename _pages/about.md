@@ -83,7 +83,7 @@ My research focuses on hybrid intelligence and shared autonomy in human interact
     <div class="activity-content">
       <strong>Embodied Intelligence Algorithm Intern</strong>
       <p>Dobot, Shanghai, China.</p>
-      <p><a href="https://arxiv.org/pdf/2612.05720" target="_blank" rel="noopener">Collaborative Technical Report: ARISE: Understanding Failure Modes and Improving the Performance of RLT in Practice</a></p>
+      <p><a href="https://arxiv.org/pdf/2612.05720" target="_blank" rel="noopener">Technical Report: ARISE: Understanding Failure Modes and Improving the Performance of RLT in Practice</a></p>
     </div>
   </div>
   <div class="activity-item">
