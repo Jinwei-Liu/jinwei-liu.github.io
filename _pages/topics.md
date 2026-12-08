@@ -36,5 +36,12 @@ nav_order: 2
       </span>
       <span class="topic-link-action">Read More</span>
     </a>
+    <a class="topic-link" href="{{ '/topics/assistive-robotic-arm-manipulation/' | relative_url }}">
+      <span>
+        <span class="topic-link-title">Wheelchair-Mounted Assistive Robotic Arm Manipulation</span>
+        <span class="topic-link-description">Developing intuitive shared-control methods for assistive robotic arms to help people with motor impairments perform everyday tasks through adaptive assistance, clear intent communication, and safe interaction.</span>
+      </span>
+      <span class="topic-link-action">Read More</span>
+    </a>
   </div>
 </section>
