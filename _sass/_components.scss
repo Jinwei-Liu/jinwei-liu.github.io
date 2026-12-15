@@ -253,6 +253,9 @@ ul.task-list input[type="checkbox"] {
 
 .about-section-heading a {
   color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
 
   &:hover {
     color: var(--global-theme-color);
