@@ -54,6 +54,16 @@ cv:
           - "Honors: National Scholarship (twice); Honorary Bachelor's Degree of Ocean University of China"
 
     Publications:
+      - title: A Shared Autonomy Framework for Preserving Sense of Agency via Human Intention Realization
+        authors:
+          - Jinwei Liu
+          - Pengfei Li
+          - Sibing Huang
+          - Tao Wang
+          - Yun-Bo Zhao
+        publisher: IEEE Robotics and Automation Letters (Accepted)
+        date: 2026
+        summary: Accepted paper on preserving sense of agency in shared autonomy through Human Intention Realization and agency-constrained authority allocation.
       - title: "Delay-Aware Shared Control for Teleoperation Systems: Intent Trajectory Prediction Under Communication Latency"
         authors:
           - Jinwei Liu
