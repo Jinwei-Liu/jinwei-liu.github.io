@@ -11,6 +11,7 @@ profile:
     <p>Ph.D. Student in Control Science and Engineering</p>
     <p>University of Science and Technology of China</p>
     <p><a href="mailto:liujinweishandong@outlook.com">liujinweishandong@outlook.com</a></p>
+    <p><a href="mailto:liujinwei@mail.ustc.edu.cn">liujinwei@mail.ustc.edu.cn</a></p>
 
 selected_papers: true
 social: true
