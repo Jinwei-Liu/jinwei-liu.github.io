@@ -6,13 +6,6 @@ description: Shared control and adaptive assistance for robotic arms supporting 
 nav: false
 ---
 
-<div class="topic-vision topic-vision-assistive-arm">
-  <figure>
-    <img src="{{ '/assets/img/topics/assistive-robotic-arm.jpg' | relative_url }}" alt="Illustrative concept of a wheelchair-mounted assistive robotic arm for daily activities.">
-    <figcaption>An illustrative concept of a mobile assistive robotic arm supporting everyday activities.</figcaption>
-  </figure>
-</div>
-
 <section class="topic-section topic-intro">
   <p>
     Assistive robotic arms can help people with motor impairments reach, grasp, and manipulate objects during everyday activities. My work focuses on making these arms intuitive and dependable through shared control that combines user input with robotic assistance.

@@ -172,10 +172,6 @@ ul.task-list input[type="checkbox"] {
   }
 }
 
-.topic-vision-assistive-arm img {
-  max-width: 780px;
-}
-
 .topic-link-list {
   display: grid;
   gap: 0.75rem;
@@ -204,6 +200,20 @@ ul.task-list input[type="checkbox"] {
       color: var(--global-theme-color);
     }
   }
+}
+
+.topic-link-visual {
+  display: block;
+  flex: 0 0 300px;
+  max-width: 38%;
+}
+
+.topic-link-visual img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.25rem;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
 }
 
 .topic-link-title,
@@ -239,6 +249,12 @@ ul.task-list input[type="checkbox"] {
 
   .topic-link-action {
     margin-top: 0.45rem;
+  }
+
+  .topic-link-visual {
+    width: 100%;
+    max-width: 420px;
+    margin-bottom: 0.8rem;
   }
 }
 // About
