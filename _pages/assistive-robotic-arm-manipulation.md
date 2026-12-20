@@ -6,7 +6,7 @@ description: Shared control and adaptive assistance for robotic arms supporting 
 nav: false
 ---
 
-<div class="topic-vision">
+<div class="topic-vision topic-vision-assistive-arm">
   <figure>
     <img src="{{ '/assets/img/topics/assistive-robotic-arm.jpg' | relative_url }}" alt="Illustrative concept of a wheelchair-mounted assistive robotic arm for daily activities.">
     <figcaption>An illustrative concept of a mobile assistive robotic arm supporting everyday activities.</figcaption>
