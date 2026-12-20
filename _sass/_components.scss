@@ -204,8 +204,8 @@ ul.task-list input[type="checkbox"] {
 
 .topic-link-visual {
   display: block;
-  flex: 0 0 300px;
-  max-width: 38%;
+  flex: 0 0 190px;
+  max-width: 190px;
 }
 
 .topic-link-visual img {
@@ -247,14 +247,24 @@ ul.task-list input[type="checkbox"] {
     display: block;
   }
 
+  .topic-link.topic-link-with-image {
+    display: grid;
+    grid-template-columns: minmax(105px, 140px) minmax(0, 1fr);
+    column-gap: 0.75rem;
+  }
+
   .topic-link-action {
     margin-top: 0.45rem;
   }
 
-  .topic-link-visual {
-    width: 100%;
-    max-width: 420px;
-    margin-bottom: 0.8rem;
+  .topic-link-with-image .topic-link-visual {
+    width: auto;
+    max-width: none;
+    margin-bottom: 0;
+  }
+
+  .topic-link-with-image .topic-link-action {
+    grid-column: 2;
   }
 }
 // About
