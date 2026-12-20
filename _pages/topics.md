@@ -37,14 +37,16 @@ nav_order: 2
       <span class="topic-link-action">Read More</span>
     </a>
     <a class="topic-link topic-link-with-image" href="{{ '/topics/assistive-robotic-arm-manipulation/' | relative_url }}">
-      <span class="topic-link-visual">
-        <img src="{{ '/assets/img/topics/assistive-robotic-arm.jpg' | relative_url }}" alt="Illustrative concept of a wheelchair-mounted assistive robotic arm for daily activities.">
+      <span class="topic-link-title">Wheelchair-Mounted Assistive Robotic Arm Manipulation</span>
+      <span class="topic-link-details">
+        <span class="topic-link-visual">
+          <img src="{{ '/assets/img/topics/assistive-robotic-arm.jpg' | relative_url }}" alt="Illustrative concept of a wheelchair-mounted assistive robotic arm for daily activities.">
+        </span>
+        <span class="topic-link-copy">
+          <span class="topic-link-description">Developing intuitive shared-control methods for assistive robotic arms to help people with motor impairments perform everyday tasks through adaptive assistance, clear intent communication, and safe interaction.</span>
+          <span class="topic-link-action">Read More</span>
+        </span>
       </span>
-      <span>
-        <span class="topic-link-title">Wheelchair-Mounted Assistive Robotic Arm Manipulation</span>
-        <span class="topic-link-description">Developing intuitive shared-control methods for assistive robotic arms to help people with motor impairments perform everyday tasks through adaptive assistance, clear intent communication, and safe interaction.</span>
-      </span>
-      <span class="topic-link-action">Read More</span>
     </a>
   </div>
 </section>
